@@ -1,0 +1,25 @@
+{
+    "name": "Remi.HoloKit.Runtime",
+    "rootNamespace": "Remi.HoloKit",
+    "references": [
+        "MixedReality.Toolkit.Core",
+        "MixedReality.Toolkit.SpatialManipulation",
+        "MixedReality.Toolkit.UXComponents",
+        "MixedReality.Toolkit.UXCore",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "autoReferenced": true,
+    "defineConstraints": [ "HOLOKIT_MRTK", "HOLOKIT_XRI" ],
+    "versionDefines": [
+        { "name": "org.mixedrealitytoolkit.core", "expression": "", "define": "HOLOKIT_MRTK" },
+        { "name": "org.mixedrealitytoolkit.uxcore", "expression": "", "define": "HOLOKIT_MRTK" },
+        { "name": "org.mixedrealitytoolkit.uxcomponents", "expression": "", "define": "HOLOKIT_MRTK" },
+        { "name": "org.mixedrealitytoolkit.spatialmanipulation", "expression": "", "define": "HOLOKIT_MRTK" },
+        { "name": "com.unity.xr.interaction.toolkit", "expression": "", "define": "HOLOKIT_XRI" }
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "name": "Remi.HoloKit.Editor",
+    "rootNamespace": "Remi.HoloKit.Editor",
+    "references": [],
+    "includePlatforms": [ "Editor" ],
+    "excludePlatforms": [],
+    "autoReferenced": true
+}

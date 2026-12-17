@@ -1,0 +1,14 @@
+# Unity / editor / OS
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+# local test output
+*.log
+Temp/
+Library/
+UserSettings/

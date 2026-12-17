@@ -1,0 +1,40 @@
+{
+    "name": "Remi.HoloKit.Editor.Setup",
+    "rootNamespace": "Remi.HoloKit.Editor.Setup",
+    "references": [
+        "Remi.HoloKit.Editor",
+        "Remi.HoloKit.Runtime",
+        "MixedReality.Toolkit.Core",
+        "MixedReality.Toolkit.Core.Editor",
+        "MixedReality.Toolkit.Input",
+        "MixedReality.Toolkit.SpatialManipulation",
+        "Unity.XR.OpenXR",
+        "Unity.XR.OpenXR.Editor",
+        "Unity.XR.Management",
+        "Unity.XR.Management.Editor",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.CoreUtils",
+        "Unity.TextMeshPro",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "HoloDemo.Interaction",
+        "HoloDemo.Rooms",
+        "HoloDemo.Rooms.Editor",
+        "HoloDemo.Simulator",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [ "Editor" ],
+    "excludePlatforms": [],
+    "autoReferenced": true,
+    "defineConstraints": [ "HOLOKIT_MRTK", "HOLOKIT_ENV", "HOLOKIT_INTERACTION", "HOLOKIT_OPENXR", "HOLOKIT_ARFOUNDATION", "HOLOKIT_URP", "HOLOKIT_XRI", "HOLOKIT_SIM" ],
+    "versionDefines": [
+        { "name": "org.mixedrealitytoolkit.core", "expression": "", "define": "HOLOKIT_MRTK" },
+        { "name": "org.mixedrealitytoolkit.input", "expression": "", "define": "HOLOKIT_MRTK" },
+        { "name": "com.holodemo.environment", "expression": "", "define": "HOLOKIT_ENV" },
+        { "name": "com.holodemo.interaction", "expression": "", "define": "HOLOKIT_INTERACTION" },
+        { "name": "com.unity.xr.openxr", "expression": "", "define": "HOLOKIT_OPENXR" },
+        { "name": "com.unity.xr.arfoundation", "expression": "", "define": "HOLOKIT_ARFOUNDATION" },
+        { "name": "com.unity.render-pipelines.universal", "expression": "", "define": "HOLOKIT_URP" },
+        { "name": "com.unity.xr.interaction.toolkit", "expression": "", "define": "HOLOKIT_XRI" },
+        { "name": "com.holodemo.simulator", "expression": "", "define": "HOLOKIT_SIM" }
+    ]
+}

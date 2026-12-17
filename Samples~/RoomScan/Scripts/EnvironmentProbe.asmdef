@@ -1,0 +1,19 @@
+{
+    "name": "EnvironmentProbe",
+    "rootNamespace": "EnvironmentProbe",
+    "references": [
+        "HoloDemo",
+        "HoloDemo.Rooms",
+        "Microsoft.MixedReality.OpenXR",
+        "MixedReality.Toolkit.Core",
+        "MixedReality.Toolkit.SpatialManipulation",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.ARSubsystems",
+        "Unity.XR.CoreUtils",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "autoReferenced": true
+}

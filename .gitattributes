@@ -1,0 +1,4 @@
+* text=auto
+*.zip binary
+*.dll binary
+*.png binary

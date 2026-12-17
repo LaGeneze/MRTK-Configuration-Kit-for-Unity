@@ -1,0 +1,14 @@
+{
+  "name": "com.remi.hololenskit",
+  "version": "1.2.0",
+  "displayName": "MRTK Configuration Kit",
+  "description": "One Unity editor window that installs MRTK 3 and everything a HoloLens 2 project needs, turns any scene into an MRTK scene (PC simulator or real headset), imports room scans, builds the Visual Studio solution and the .msix with a progress bar, and installs the app on the headset over USB.",
+  "unity": "6000.0",
+  "keywords": [ "hololens", "hololens2", "mrtk", "mrtk3", "mixed reality", "openxr", "uwp", "xr" ],
+  "author": { "name": "LaGeneze", "url": "https://github.com/LaGeneze" },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/LaGeneze/MRTK-Configuration-Kit-for-Unity#readme",
+  "changelogUrl": "https://github.com/LaGeneze/MRTK-Configuration-Kit-for-Unity/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/LaGeneze/MRTK-Configuration-Kit-for-Unity/blob/main/THIRD_PARTY_NOTICES.md",
+  "samples": []
+}
